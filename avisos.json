@@ -1,5 +1,60 @@
 {
   "formato": 1,
   "atualizado_em": "2026-12-29",
-  "avisos": []
+  "avisos": [
+    {
+      "id": "reforma-2027-17-19",
+      "titulo": "Reforma Tributária",
+      "mensagem": "<p>A cobrança do IBS, da CBS e do Imposto Seletivo começa em 1º de março de 2027. Veja o que a sua empresa precisa configurar até 28 de fevereiro.</p>",
+      "link": "https://ciel-it.com/base-de-conhecimento/odoo-17-18-19",
+      "link_texto": "Ver os manuais",
+      "inicio": "2026-12-29",
+      "fim": "2027-02-28",
+      "publico": "todos",
+      "tipo": "warning",
+      "prioridade": 10,
+      "versoes": [
+        "17.0",
+        "18.0",
+        "19.0"
+      ]
+    },
+    {
+      "id": "reforma-2027-14-16",
+      "titulo": "Reforma Tributária",
+      "mensagem": "<p>A cobrança do IBS, da CBS e do Imposto Seletivo começa em 1º de março de 2027. Veja o que a sua empresa precisa configurar até 28 de fevereiro.</p>",
+      "link": "https://ciel-it.com/base-de-conhecimento/odoo-14-15-16",
+      "link_texto": "Ver os manuais",
+      "inicio": "2026-12-29",
+      "fim": "2027-02-28",
+      "publico": "todos",
+      "tipo": "warning",
+      "prioridade": 10,
+      "versoes": [
+        "14.0",
+        "15.0",
+        "16.0"
+      ]
+    },
+    {
+      "id": "novidade-avisos-e-base",
+      "titulo": "Novidade",
+      "mensagem": "<p>Os avisos da CIEL agora aparecem aqui, e os manuais estão no menu do seu usuário, no canto superior direito.</p>",
+      "link": "https://ciel-it.com/blog/blog-ciel-it-4/avisos-da-ciel-e-manuais-agora-dentro-do-seu-odoo-20",
+      "link_texto": "Ver como funciona",
+      "inicio": "2026-12-29",
+      "fim": "2027-01-31",
+      "publico": "todos",
+      "tipo": "info",
+      "prioridade": 20,
+      "versoes": [
+        "14.0",
+        "15.0",
+        "16.0",
+        "17.0",
+        "18.0",
+        "19.0"
+      ]
+    }
+  ]
 }
